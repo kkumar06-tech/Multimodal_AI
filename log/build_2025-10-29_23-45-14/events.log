@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000561] (-) JobUnselected: {'identifier': 'my-test-package'}
+[0.000706] (-) JobUnselected: {'identifier': 'python'}
+[0.000725] (-) EventReactorShutdown: {}

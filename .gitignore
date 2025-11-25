@@ -1,0 +1,10 @@
+**/__pycache__/
+*.pyc
+
+data/frames/*.png
+data/logs/*.json
+data/logs/*.jsonl
+data/maze_dataset
+data/mazes
+mmenv
+Gitlab_Access.txt
