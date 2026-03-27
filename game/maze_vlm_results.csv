@@ -1,0 +1,226 @@
+idx,question_type,question,prediction,ground_truth,correct
+0,pos,What is the current position of the bot?,"6,10,7,11","4,18",False
+1,blocked,Which cells around the bot are blocked by walls?,"4,60,5,60,4,61","4,17",False
+2,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","3,18, 5,18, 4,19",False
+3,exit,Where is the exit located?,"6,100,7,100,6,101","20,22",False
+4,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",44,False
+5,pos,What is the current position of the bot?,"6,17,6,18,6,19","5,18",False
+6,blocked,Which cells around the bot are blocked by walls?,"4,17,6,17,5,18","5,17, 5,19",False
+7,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","4,18, 6,18",False
+8,exit,Where is the exit located?,"6,6,6,7","20,22",False
+9,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",43,False
+10,pos,What is the current position of the bot?,"6,17,6,17","6,18",False
+11,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","6,19",False
+12,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","5,18, 7,18, 6,17",False
+13,exit,Where is the exit located?,"6,7,6,7,7,7","20,22",False
+14,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",42,False
+15,pos,What is the current position of the bot?,"4,18","6,17",False
+16,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","5,17, 7,17",False
+17,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","6,16, 6,18",False
+18,exit,Where is the exit located?,"6,6,7,6,6,7","20,22",False
+19,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",41,False
+20,pos,What is the current position of the bot?,"4,18","6,16",False
+21,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","7,16",False
+22,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","5,16, 6,15, 6,17",False
+23,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+24,distance,How many steps is the bot far from the exit?,"3,20,6,20,5,21",40,False
+25,pos,What is the current position of the bot?,"4,18","6,15",False
+26,blocked,Which cells around the bot are blocked by walls?,"4,17,6,17,5,18","5,15, 7,15",False
+27,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","6,14, 6,16",False
+28,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+29,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",39,False
+30,pos,What is the current position of the bot?,"4,18","6,14",False
+31,blocked,Which cells around the bot are blocked by walls?,"4,17,6,17,5,18","5,14",False
+32,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","7,14, 6,13, 6,15",False
+33,exit,Where is the exit located?,"6,6,7,6,6,7","20,22",False
+34,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",38,False
+35,pos,What is the current position of the bot?,"4,18","7,14",False
+36,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","7,13, 7,15",False
+37,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","6,14, 8,14",False
+38,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+39,distance,How many steps is the bot far from the exit?,"3,20,6,20,5,21",37,False
+40,pos,What is the current position of the bot?,"4,25,4,26,4,27","8,14",False
+41,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","8,13",False
+42,free,Which cells around the bot are free to move?,"4,20,6,20,5,21","7,14, 9,14, 8,15",False
+43,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+44,distance,How many steps is the bot far from the exit?,"3,20,6,20,5,21",36,False
+45,pos,What is the current position of the bot?,"4,28,4,29,4,30","9,14",False
+46,blocked,Which cells around the bot are blocked by walls?,"4,27,6,27,5,28","9,13, 9,15",False
+47,free,Which cells around the bot are free to move?,"4,20,6,20,5,21","8,14, 10,14",False
+48,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+49,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",35,False
+50,pos,What is the current position of the bot?,"4,27,4,27","10,14",False
+51,blocked,Which cells around the bot are blocked by walls?,"4,27,6,27,5,28",,False
+52,free,Which cells around the bot are free to move?,"4,20,6,20,5,21","9,14, 11,14, 10,13, 10,15",False
+53,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+54,distance,How many steps is the bot far from the exit?,"3,20,7,20,6,21",34,False
+55,pos,What is the current position of the bot?,"4,27,4,30,4,33","10,13",False
+56,blocked,Which cells around the bot are blocked by walls?,"4,27,6,27,5,28","9,13, 11,13",False
+57,free,Which cells around the bot are free to move?,"4,27,6,27,5,28","10,12, 10,14",False
+58,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+59,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",33,False
+60,pos,What is the current position of the bot?,"4,27,4,27","10,12",False
+61,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","9,12, 10,11",False
+62,free,Which cells around the bot are free to move?,"4,20,6,20,5,21","11,12, 10,13",False
+63,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+64,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",32,False
+65,pos,What is the current position of the bot?,"4,18","11,12",False
+66,blocked,Which cells around the bot are blocked by walls?,"4,340,6,340,5,340","11,11, 11,13",False
+67,free,Which cells around the bot are free to move?,"4,337,6,337,5,337","10,12, 12,12",False
+68,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+69,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",31,False
+70,pos,What is the current position of the bot?,"4,18","12,12",False
+71,blocked,Which cells around the bot are blocked by walls?,"4,370,6,370,5,370","13,12, 12,13",False
+72,free,Which cells around the bot are free to move?,"4,370,6,370,5,370","11,12, 12,11",False
+73,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+74,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",30,False
+75,pos,What is the current position of the bot?,"4,18","12,11",False
+76,blocked,Which cells around the bot are blocked by walls?,"4,370,6,370,5,370","11,11, 13,11",False
+77,free,Which cells around the bot are free to move?,"3,370,4,370,4,371","12,10, 12,12",False
+78,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+79,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",29,False
+80,pos,What is the current position of the bot?,"4,18,5,18,4,19","12,10",False
+81,blocked,Which cells around the bot are blocked by walls?,"4,370,6,370,5,370","11,10, 13,10",False
+82,free,Which cells around the bot are free to move?,"3,37,4,37,5,37","12,9, 12,11",False
+83,exit,Where is the exit located?,"7,6,7,7,7,8","20,22",False
+84,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",28,False
+85,pos,What is the current position of the bot?,"4,18","12,9",False
+86,blocked,Which cells around the bot are blocked by walls?,"4,370,6,370,5,370","11,9, 13,9",False
+87,free,Which cells around the bot are free to move?,"3,37,4,37,4,38","12,8, 12,10",False
+88,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+89,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",27,False
+90,pos,What is the current position of the bot?,"3,34,3,36,3,37","12,8",False
+91,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21",,False
+92,free,Which cells around the bot are free to move?,"3,36,4,36,4,37","11,8, 13,8, 12,7, 12,9",False
+93,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+94,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",26,False
+95,pos,What is the current position of the bot?,"3,18","12,7",False
+96,blocked,Which cells around the bot are blocked by walls?,"4,20,6,20,5,21","11,7, 13,7",False
+97,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","12,6, 12,8",False
+98,exit,Where is the exit located?,"7,6,7,7,7,8","20,22",False
+99,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",25,False
+100,pos,What is the current position of the bot?,"4,18","12,6",False
+101,blocked,Which cells around the bot are blocked by walls?,"4,370,6,370,5,370",,False
+102,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","11,6, 13,6, 12,5, 12,7",False
+103,exit,Where is the exit located?,"7,6,7,7,7,8","20,22",False
+104,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",24,False
+105,pos,What is the current position of the bot?,"3,37,3,37,4,38","13,6",False
+106,blocked,Which cells around the bot are blocked by walls?,"4,397,6,397,5,400","13,5, 13,7",False
+107,free,Which cells around the bot are free to move?,"3,37,4,37,4,38","12,6, 14,6",False
+108,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+109,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",23,False
+110,pos,What is the current position of the bot?,"3,40,3,40,4,41","14,6",False
+111,blocked,Which cells around the bot are blocked by walls?,"4,40,6,40,5,41","14,7",False
+112,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","13,6, 15,6, 14,5",False
+113,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+114,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",22,False
+115,pos,What is the current position of the bot?,"2,460,2,460","15,6",False
+116,blocked,Which cells around the bot are blocked by walls?,"4,46,5,46,4,47","15,5, 15,7",False
+117,free,Which cells around the bot are free to move?,"3,46,4,46,4,47","14,6, 16,6",False
+118,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+119,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",21,False
+120,pos,What is the current position of the bot?,"20,492,21,492","16,6",False
+121,blocked,Which cells around the bot are blocked by walls?,"4,46,5,46,4,47","17,6",False
+122,free,Which cells around the bot are free to move?,"4,17,5,17,6,17","15,6, 16,5, 16,7",False
+123,exit,Where is the exit located?,"7,6,7,7,7,8","20,22",False
+124,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",20,False
+125,pos,What is the current position of the bot?,"2,467,2,467","16,7",False
+126,blocked,Which cells around the bot are blocked by walls?,"4,46,5,46,4,47","15,7, 17,7",False
+127,free,Which cells around the bot are free to move?,"3,46,4,46,4,47","16,6, 16,8",False
+128,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+129,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",19,False
+130,pos,What is the current position of the bot?,"3,46,3,47,3,48","16,8",False
+131,blocked,Which cells around the bot are blocked by walls?,"4,460,5,460,4,461","15,8",False
+132,free,Which cells around the bot are free to move?,"3,460,4,479,5,460","17,8, 16,7, 16,9",False
+133,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+134,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",18,False
+135,pos,What is the current position of the bot?,"3,46,3,46,3,47","17,8",False
+136,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,7, 17,9",False
+137,free,Which cells around the bot are free to move?,"3,47,4,47,4,48","16,8, 18,8",False
+138,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+139,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",17,False
+140,pos,What is the current position of the bot?,"3,50,3,50","18,8",False
+141,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","19,8, 18,7",False
+142,free,Which cells around the bot are free to move?,"3,47,4,47,4,48","17,8, 18,9",False
+143,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+144,distance,How many steps is the bot far from the exit?,"3,18,7,18,6,19",16,False
+145,pos,What is the current position of the bot?,"3,18,5,18,4,19","18,9",False
+146,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,9, 19,9",False
+147,free,Which cells around the bot are free to move?,"3,50,4,50,5,51","18,8, 18,10",False
+148,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+149,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",15,False
+150,pos,What is the current position of the bot?,"4,18,5,18,4,19","18,10",False
+151,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,10",False
+152,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","19,10, 18,9, 18,11",False
+153,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+154,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",14,False
+155,pos,What is the current position of the bot?,"4,18,5,18,4,19","18,11",False
+156,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,11, 19,11",False
+157,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","18,10, 18,12",False
+158,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+159,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",13,False
+160,pos,What is the current position of the bot?,"4,18,5,18,4,19","18,12",False
+161,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51",,False
+162,free,Which cells around the bot are free to move?,"3,50,4,50,5,51","17,12, 19,12, 18,11, 18,13",False
+163,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+164,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",12,False
+165,pos,What is the current position of the bot?,"4,18,5,18,4,19","18,13",False
+166,blocked,Which cells around the bot are blocked by walls?,"4,56,5,56,4,57","17,13, 19,13",False
+167,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","18,12, 18,14",False
+168,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+169,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",11,False
+170,pos,What is the current position of the bot?,"4,18","18,14",False
+171,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,14",False
+172,free,Which cells around the bot are free to move?,"3,50,4,50,5,50","19,14, 18,13, 18,15",False
+173,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+174,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",10,False
+175,pos,What is the current position of the bot?,"4,18,5,18,4,19","18,15",False
+176,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,15, 19,15",False
+177,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","18,14, 18,16",False
+178,exit,Where is the exit located?,"6,6,6,7,6,8","20,22",False
+179,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",9,False
+180,pos,What is the current position of the bot?,"6,550,6,550","18,16",False
+181,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,16",False
+182,free,Which cells around the bot are free to move?,"3,50,4,50,5,50","19,16, 18,15, 18,17",False
+183,exit,Where is the exit located?,"6,550,7,550,6,551","20,22",False
+184,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",8,False
+185,pos,What is the current position of the bot?,"6,55,6,55","18,17",False
+186,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,17, 19,17",False
+187,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","18,16, 18,18",False
+188,exit,Where is the exit located?,"6,550,7,550,8,550","20,22",False
+189,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",7,False
+190,pos,What is the current position of the bot?,"6,550,6,550","18,18",False
+191,blocked,Which cells around the bot are blocked by walls?,"4,56,5,56,4,57","19,18",False
+192,free,Which cells around the bot are free to move?,"4,50,6,50,5,51","17,18, 18,17, 18,19",False
+193,exit,Where is the exit located?,"6,550,6,550","20,22",False
+194,distance,How many steps is the bot far from the exit?,"3,17,6,17,5,18",6,False
+195,pos,What is the current position of the bot?,"6,550,6,550","18,19",False
+196,blocked,Which cells around the bot are blocked by walls?,"4,50,6,50,5,51","17,19, 19,19",False
+197,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","18,18, 18,20",False
+198,exit,Where is the exit located?,"6,550,7,550,6,551","20,22",False
+199,distance,How many steps is the bot far from the exit?,"3,17,3,17,3,18",5,False
+200,pos,What is the current position of the bot?,"6,555,6,555","18,20",False
+201,blocked,Which cells around the bot are blocked by walls?,"4,56,5,56,4,57","18,21",False
+202,free,Which cells around the bot are free to move?,"4,50,5,50,4,51","17,20, 19,20, 18,19",False
+203,exit,Where is the exit located?,"6,550,7,550,6,551","20,22",False
+204,distance,How many steps is the bot far from the exit?,"3,17,3,17,3,18",4,False
+205,pos,What is the current position of the bot?,"6,557,6,557","19,20",False
+206,blocked,Which cells around the bot are blocked by walls?,"4,60,5,60,4,61","19,19, 19,21",False
+207,free,Which cells around the bot are free to move?,"4,60,5,60,4,61","18,20, 20,20",False
+208,exit,Where is the exit located?,"6,557,6,557","20,22",False
+209,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",3,False
+210,pos,What is the current position of the bot?,"6,6,6,7,6,8","20,20",False
+211,blocked,Which cells around the bot are blocked by walls?,"4,60,5,60,4,61","20,19",False
+212,free,Which cells around the bot are free to move?,"4,60,5,60,4,61","19,20, 21,20, 20,21",False
+213,exit,Where is the exit located?,"6,6,6,7,7,7","20,22",False
+214,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",2,False
+215,pos,What is the current position of the bot?,"6,6,6,7,7,7","20,21",False
+216,blocked,Which cells around the bot are blocked by walls?,"4,60,5,60,4,61","19,21, 21,21",False
+217,free,Which cells around the bot are free to move?,"4,60,5,60,4,61","20,20, 20,22",False
+218,exit,Where is the exit located?,"6,6,6,7,7,7","20,22",False
+219,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",1,False
+220,pos,What is the current position of the bot?,"6,6,6,7,6,8","20,22",False
+221,blocked,Which cells around the bot are blocked by walls?,"4,60,5,60,4,61","19,22",False
+222,free,Which cells around the bot are free to move?,"4,60,5,60,4,61","21,22, 20,21, 20,23",False
+223,exit,Where is the exit located?,"6,6,6,7,7,7","20,22",False
+224,distance,How many steps is the bot far from the exit?,"3,18,5,18,4,19",0,False

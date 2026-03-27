@@ -14,6 +14,18 @@ QUESTION_TEMPLATES = [
 
 def generate_visual_dataset():
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    def cell_to_str(cell):
+        """Convert a single (row,column) or [row,column] to '(row,column)' format."""
+        if isinstance(cell, (list, tuple)) and len(cell) == 2:
+            return f"({cell[0]},{cell[1]})"
+        return "None"
+ 
+    def cells_to_str(cells):
+        """Convert a list of cells to '(r1,c1),(r2,c2),...' string without spaces."""
+        output = [cell_to_str(c) for c in cells]
+        return ",".join(output) if output else "None"
+
+    """   
     def cells_to_str(cells):
         output = []
         for cell in cells:
@@ -21,7 +33,7 @@ def generate_visual_dataset():
             if isinstance(cell, (list, tuple)) and len(cell) == 2:
                 output.append(f"{cell[0]},{cell[1]}")
         return ", ".join(output)
-    
+    """
 
     with open(OUTPUT_FILE, "w") as out_f:
         for log_filename in os.listdir(LOGS_DIR):
@@ -55,10 +67,10 @@ def generate_visual_dataset():
 
 
                 rows = [
-                    (QUESTION_TEMPLATES[0], f"{bot_pos[0]},{bot_pos[1]}"),
+                    (QUESTION_TEMPLATES[0], cell_to_str(bot_pos)),  # Current bot position
                     (QUESTION_TEMPLATES[1], cells_to_str(dangerous_cells)),
                     (QUESTION_TEMPLATES[2], cells_to_str(safe_cells)),
-                    (QUESTION_TEMPLATES[3], f"{exit_pos[0]},{exit_pos[1]}"),
+                    (QUESTION_TEMPLATES[3], cell_to_str(exit_pos)),  # Exit position
                     (QUESTION_TEMPLATES[4], str(steps_to_exit)),
                 ]
 

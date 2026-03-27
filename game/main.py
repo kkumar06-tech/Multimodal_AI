@@ -8,8 +8,8 @@ from generate_language_dataset import generate_language_dataset
 
 
 # --- Settings ---
-WIDTH, HEIGHT = 750, 750
-ROWS, COLS = 25, 25    #To change the maze
+WIDTH, HEIGHT = 1024, 1024
+ROWS, COLS = 30, 30   #To change the maze
 CELL_SIZE = min(WIDTH // COLS, HEIGHT // ROWS)
 
 

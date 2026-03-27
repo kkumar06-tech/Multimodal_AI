@@ -132,14 +132,14 @@ class Maze:
             y = row * self.CELL_SIZE
             pygame.draw.line(self.screen, GRID_COLOR,
                             (0, y), (self.WIDTH, y), 1)
-        """
+        
         # 3. Draw coordinate labels
         font = pygame.font.Font(None, 16)  # Small font
-        LABEL_COLOR = (200, 200, 200)  # Light gray
+        LABEL_COLOR = (255, 0, 0)  # red
         
         # X-axis labels (top)
-        for col in range(self.COLS):y
-            if col % 5 == 0:  # Label every 5th column to avoid clutter
+        for col in range(self.COLS):
+            #if col % 5 == 0:  # Label every 5th column to avoid clutter
                 x = col * self.CELL_SIZE + self.CELL_SIZE // 2
                 label = font.render(str(col), True, LABEL_COLOR)
                 label_rect = label.get_rect(center=(x, 10))
@@ -147,12 +147,12 @@ class Maze:
         
         # Y-axis labels (left)
         for row in range(self.ROWS):
-            if row % 5 == 0:  # Label every 5th row
+            #if row % 5 == 0:  # Label every 5th row
                 y = row * self.CELL_SIZE + self.CELL_SIZE // 2
                 label = font.render(str(row), True, LABEL_COLOR)
                 label_rect = label.get_rect(center=(10, y))
                 self.screen.blit(label, label_rect)
-        """
+        
         pygame.display.flip()
     
     def save_maze(self, filepath=None, maze_name=None):
